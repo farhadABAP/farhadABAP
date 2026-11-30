@@ -11,7 +11,7 @@ I am an SAP Developer focused on bridging the gap between classic SAP systems (E
 I built a full-stack simulation demonstrating how an external AI system extracts data and sends it to an SAP RAP (RESTful Application Programming Model) OData service.
 *   **Backend:** ABAP Cloud, RAP, CDS Views, JSON Validation & Error Handling.
 *   **Frontend:** HTML, JavaScript (simulating the JSON payload).
-*   **👉 [Click here to view the Live Demo on GitHub Pages](INSERT_YOUR_GITHUB_PAGES_LINK_HERE)** 
+*   **👉 [Click here to view the Live Demo on GitHub Pages](https://farhadabap.github.io/sap-ai-integration-demo/)** 
 
 ---
 
