@@ -1,4 +1,4 @@
-# Hi there, I'm Farhad Chowdhury 👋
+# Hi there, I'm Farhad 👋
 
 ### SAP Developer | Backend, Cloud & AI Integration
 **ABAP · SAP BTP · RAP · CDS Views · REST APIs · AI Agents (Joule) · JavaScript**
