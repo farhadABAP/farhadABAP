@@ -49,6 +49,5 @@ I built a full-stack simulation demonstrating how an external AI system extracts
 
 ### 🤝 Let's Connect
 *   💼 [LinkedIn](https://de.linkedin.com/in/farhad-chowdhury)
-*   📧 [farhad.chowdhury@web.de]
 
 *"The best way to predict the future is to build it."*
